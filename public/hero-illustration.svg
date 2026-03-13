@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none">
+  <!-- Background glow -->
+  <ellipse cx="260" cy="200" rx="200" ry="160" fill="url(#bgGlow)" opacity="0.3"/>
+
+  <!-- Monitor / laptop base -->
+  <rect x="100" y="80" width="320" height="200" rx="16" fill="#1e1b4b" stroke="#4f46e5" stroke-width="2"/>
+  <!-- Screen inner -->
+  <rect x="116" y="96" width="288" height="168" rx="8" fill="#0f0a2e"/>
+
+  <!-- Code lines on screen -->
+  <!-- Line 1: keyword + function -->
+  <rect x="132" y="116" width="36" height="8" rx="3" fill="#818cf8"/>
+  <rect x="176" y="116" width="60" height="8" rx="3" fill="#a78bfa"/>
+  <rect x="244" y="116" width="20" height="8" rx="3" fill="#e2e8f0" opacity="0.6"/>
+
+  <!-- Line 2: indented prop -->
+  <rect x="148" y="134" width="24" height="8" rx="3" fill="#34d399"/>
+  <rect x="180" y="134" width="44" height="8" rx="3" fill="#e2e8f0" opacity="0.6"/>
+  <rect x="232" y="134" width="16" height="8" rx="3" fill="#f472b6"/>
+
+  <!-- Line 3: indented value -->
+  <rect x="148" y="152" width="32" height="8" rx="3" fill="#34d399"/>
+  <rect x="188" y="152" width="52" height="8" rx="3" fill="#fbbf24"/>
+
+  <!-- Line 4: closing bracket + return -->
+  <rect x="132" y="170" width="16" height="8" rx="3" fill="#818cf8"/>
+  <rect x="156" y="170" width="40" height="8" rx="3" fill="#e2e8f0" opacity="0.4"/>
+
+  <!-- Line 5: JSX tag -->
+  <rect x="148" y="188" width="12" height="8" rx="3" fill="#60a5fa"/>
+  <rect x="168" y="188" width="48" height="8" rx="3" fill="#a78bfa"/>
+  <rect x="224" y="188" width="12" height="8" rx="3" fill="#60a5fa"/>
+
+  <!-- Line 6: closing -->
+  <rect x="132" y="206" width="20" height="8" rx="3" fill="#818cf8"/>
+  <rect x="160" y="206" width="32" height="8" rx="3" fill="#e2e8f0" opacity="0.4"/>
+
+  <!-- Cursor blink -->
+  <rect x="200" y="206" width="2" height="10" rx="1" fill="#818cf8" opacity="0.9">
+    <animate attributeName="opacity" values="0;1;0" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Terminal prompt dots at top of screen -->
+  <circle cx="132" cy="106" r="4" fill="#f87171"/>
+  <circle cx="146" cy="106" r="4" fill="#fbbf24"/>
+  <circle cx="160" cy="106" r="4" fill="#34d399"/>
+
+  <!-- Monitor stand -->
+  <rect x="240" y="280" width="40" height="16" rx="4" fill="#312e81"/>
+  <rect x="220" y="294" width="80" height="8" rx="4" fill="#312e81"/>
+
+  <!-- Floating code snippets -->
+  <!-- Left snippet card -->
+  <rect x="30" y="120" width="65" height="48" rx="10" fill="#1e1b4b" stroke="#6366f1" stroke-width="1" opacity="0.85"/>
+  <rect x="40" y="132" width="28" height="6" rx="3" fill="#818cf8"/>
+  <rect x="40" y="144" width="44" height="6" rx="3" fill="#34d399"/>
+  <rect x="40" y="156" width="36" height="6" rx="3" fill="#fbbf24"/>
+
+  <!-- Right snippet card -->
+  <rect x="425" y="140" width="70" height="52" rx="10" fill="#1e1b4b" stroke="#a855f7" stroke-width="1" opacity="0.85"/>
+  <rect x="435" y="152" width="44" height="6" rx="3" fill="#f472b6"/>
+  <rect x="435" y="164" width="36" height="6" rx="3" fill="#60a5fa"/>
+  <rect x="435" y="176" width="40" height="6" rx="3" fill="#34d399"/>
+
+  <!-- Bottom right tech badge -->
+  <rect x="380" y="230" width="78" height="30" rx="10" fill="#312e81" stroke="#6366f1" stroke-width="1" opacity="0.9"/>
+  <rect x="392" y="241" width="12" height="8" rx="2" fill="#818cf8"/>
+  <rect x="410" y="242" width="36" height="6" rx="3" fill="#e2e8f0" opacity="0.8"/>
+
+  <!-- Bottom left badge (PHP) -->
+  <rect x="62" y="228" width="68" height="30" rx="10" fill="#312e81" stroke="#6366f1" stroke-width="1" opacity="0.9"/>
+  <rect x="74" y="239" width="12" height="8" rx="2" fill="#f472b6"/>
+  <rect x="92" y="240" width="28" height="6" rx="3" fill="#e2e8f0" opacity="0.8"/>
+
+  <!-- Small floating orbs -->
+  <circle cx="80" cy="80" r="6" fill="#818cf8" opacity="0.5">
+    <animate attributeName="cy" values="80;72;80" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="440" cy="100" r="8" fill="#a855f7" opacity="0.4">
+    <animate attributeName="cy" values="100;92;100" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="300" r="5" fill="#60a5fa" opacity="0.5">
+    <animate attributeName="cy" values="300;292;300" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="460" cy="310" r="6" fill="#34d399" opacity="0.4">
+    <animate attributeName="cy" values="310;302;310" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Defs -->
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
